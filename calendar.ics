@@ -923,4 +923,104 @@ LOCATION:Online via Microsoft Reactor
 DESCRIPTION:Topic: AI Agents\nPrice: No fee listed\; registration required\nRegistration: https://developer.microsoft.com/en-us/reactor/events/27792/
 URL:https://developer.microsoft.com/en-us/reactor/events/27792/
 END:VEVENT
+BEGIN:VEVENT
+UID:evt-20261124-amsterdam-jug-metafactory@amsai.events
+DTSTAMP:20261121T083000Z
+DTSTART:20261124T170000Z
+DTEND:20261124T200000Z
+SUMMARY:Amsterdam JUG Meetup at Metafactory
+LOCATION:MetaFactory BV\, Zekeringstraat 32 E\, 1014 BS Amsterdam
+DESCRIPTION:Topic: AI Agents Price: Free\n\nThree technical talks on agent orchestration\, capability-mesh architecture and post-quantum Java security.\n\nRegistration: https://www.meetup.com/nl-nl/amsterdam-java-user-group/events/317048407/ Source: https://www.meetup.com/nl-nl/amsterdam-java-user-group/events/317048407/
+URL:https://www.meetup.com/nl-nl/amsterdam-java-user-group/events/317048407/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-20261126-multi-agent-travel-adk@amsai.events
+DTSTAMP:20261121T083000Z
+DTSTART:20261126T170000Z
+DTEND:20261126T200000Z
+SUMMARY:Build a Multi-Agent Travel Assistant with Google ADK
+LOCATION:Waag Futurelab\, Nieuwmarkt 4\, 1012 CR Amsterdam + Online
+DESCRIPTION:Topic: AI Agents Price: Free\n\nHands-on hybrid workshop building a structured multi-agent travel assistant with Google ADK.\n\nRegistration: https://www.meetup.com/nl-nl/pyladiesams/events/316978480/ Source: https://www.meetup.com/nl-nl/pyladiesams/events/316978480/
+URL:https://www.meetup.com/nl-nl/pyladiesams/events/316978480/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-20261126-ai-nonprofits-data-drinks@amsai.events
+DTSTAMP:20261121T083000Z
+DTSTART:20261126T163000Z
+DTEND:20261126T200000Z
+SUMMARY:When Every Prediction Counts: How AI Helps Nonprofits
+LOCATION:Xomnia\, Vierwindenstraat 149\, 1013 LA Amsterdam
+DESCRIPTION:Topic: Data & ML Price: Free\; limited capacity / waitlist may apply\n\nApplied-AI cases from the Red Cross\, Rainforest Alliance and Doctors Without Borders.\n\nRegistration: https://www.meetup.com/nl-nl/data-drinks/events/317173055/ Source: https://www.meetup.com/nl-nl/data-drinks/events/317173055/
+URL:https://www.meetup.com/nl-nl/data-drinks/events/317173055/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-20261126-data-thursday-governance@amsai.events
+DTSTAMP:20261121T083000Z
+DTSTART:20261126T170000Z
+DTEND:20261126T203000Z
+SUMMARY:Data Thursday: Automated Data Governance
+LOCATION:B. Amsterdam B3\, Johan Huizingalaan 400\, Amsterdam + Online
+DESCRIPTION:Topic: Data & ML Price: Free\n\nA practical hybrid session on replacing spreadsheet chaos with auditable\, human-approved data workflows.\n\nRegistration: https://www.meetup.com/nl-nl/data-thursday/events/312574917/ Source: https://www.meetup.com/nl-nl/data-thursday/events/312574917/
+URL:https://www.meetup.com/nl-nl/data-thursday/events/312574917/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-20261130-gpu-kernel-engineering@amsai.events
+DTSTAMP:20261121T083000Z
+DTSTART:20261130T170000Z
+DTEND:20261130T180000Z
+SUMMARY:Make Your GPU Earn Its Keep: A Kernel Engineering Deep Dive
+LOCATION:Online via Zoom
+DESCRIPTION:Topic: Data & ML Price: No fee listed\n\nTechnical online session on profiling and optimizing CUDA and PyTorch kernels for modern AI workloads.\n\nRegistration: https://www.meetup.com/nl-nl/ai-performance-engineering-amsterdam/events/317171533/ Source: https://www.meetup.com/nl-nl/ai-performance-engineering-amsterdam/events/317171533/
+URL:https://www.meetup.com/nl-nl/ai-performance-engineering-amsterdam/events/317171533/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-20261201-earth-virtual-expert@amsai.events
+DTSTAMP:20261121T083000Z
+DTSTART:20261201T130000Z
+DTEND:20261201T143000Z
+SUMMARY:An Agentic Platform for Earth Intelligence: Explore the Earth Virtual Expert
+LOCATION:Online via AI for Good Neural Network
+DESCRIPTION:Topic: Geospatial AI Price: No fee listed\; account registration required\n\nHands-on GeoAI workshop using an open-source Earth-observation agent\, MCP tools and LangGraph.\n\nRegistration: https://aiforgood.itu.int/event/an-agentic-platform-for-earth-intelligence-earth-virtual-experts-community-driven-model-context-protocol-registry/ Source: https://aiforgood.itu.int/event/an-agentic-platform-for-earth-intelligence-earth-virtual-experts-community-driven-model-context-protocol-registry/
+URL:https://aiforgood.itu.int/event/an-agentic-platform-for-earth-intelligence-earth-virtual-experts-community-driven-model-context-protocol-registry/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-20261203-ai-sdlc-collective-jug@amsai.events
+DTSTAMP:20261121T083000Z
+DTSTART:20261203T170000Z
+DTEND:20261203T200000Z
+SUMMARY:AI on the Software Development Life Cycle
+LOCATION:ABN AMRO\, Gustav Mahlerlaan 10\, 1082 PP Amsterdam
+DESCRIPTION:Topic: AI Agents Price: Free\; organizer approval required\n\nThree practitioner talks on durable processing\, recoverable production agents and engineering knowledge in the agentic era.\n\nRegistration: https://luma.com/aic-ne-12-3 Source: https://luma.com/aic-ne-12-3
+URL:https://luma.com/aic-ne-12-3
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-20261204-google-gke-gemini@amsai.events
+DTSTAMP:20261121T083000Z
+DTSTART:20261204T170000Z
+DTEND:20261204T180000Z
+SUMMARY:AI Deep Dive with Google: Platform Engineering on GKE Using Gemini
+LOCATION:Online via AICamp
+DESCRIPTION:Topic: AI Agents Price: No fee listed\; account registration required\n\nGoogle-led technical session on using Gemini across GKE and the agent-development lifecycle.\n\nRegistration: https://www.aicamp.ai/event/eventdetails/W2026120409 Source: https://www.aicamp.ai/event/eventdetails/W2026120409
+URL:https://www.aicamp.ai/event/eventdetails/W2026120409
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-20261209-durable-agent-execution@amsai.events
+DTSTAMP:20261121T083000Z
+DTSTART:20261209T180000Z
+DTEND:20261209T190000Z
+SUMMARY:AI Deep Dive: Durable Execution for Agents
+LOCATION:Online via AICamp
+DESCRIPTION:Topic: AI Agents Price: No fee listed\; account registration required\n\nAWS and Diagrid session on recoverable\, verifiable execution for long-running production agents.\n\nRegistration: https://www.aicamp.ai/event/eventdetails/W2026120910 Source: https://www.aicamp.ai/event/eventdetails/W2026120910
+URL:https://www.aicamp.ai/event/eventdetails/W2026120910
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-20261216-ai-builders-amsterdam@amsai.events
+DTSTAMP:20261121T083000Z
+DTSTART:20261216T163000Z
+DTEND:20261216T200000Z
+SUMMARY:AI Builders Amsterdam - Dec 16
+LOCATION:StartDock Coworking Prins Hendrikkade\, Prins Hendrikkade 21e\, 1012 TL Amsterdam
+DESCRIPTION:Topic: AI Agents Price: €10 suggested / pay what you can\; student or bootstrapper ticket requires approval\n\nTechnical builder meetup on GenAI developer tools\, APIs\, RAG\, agent frameworks and models.\n\nRegistration: https://luma.com/ams-dec16 Source: https://luma.com/ams-dec16
+URL:https://luma.com/ams-dec16
+END:VEVENT
 END:VCALENDAR
