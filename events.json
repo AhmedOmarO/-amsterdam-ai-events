@@ -1691,6 +1691,285 @@
       "location": "Online via Microsoft Reactor",
       "registration_url": "https://developer.microsoft.com/en-us/reactor/events/27792/",
       "source_url": "https://developer.microsoft.com/en-us/reactor/events/27792/"
+    },
+    {
+      "event_id": "evt-20261124-amsterdam-jug-metafactory",
+      "date": "2026-11-24",
+      "start_datetime": "2026-11-24T18:00:00+01:00",
+      "end_datetime": "2026-11-24T21:00:00+01:00",
+      "name": "Amsterdam JUG Meetup at Metafactory",
+      "type": "AI Agents",
+      "summary": "Three technical talks on agent orchestration, capability-mesh architecture and post-quantum Java security.",
+      "description": "This Amsterdam Java User Group evening combines three practitioner talks. Ricky van Rijn explains an internal agent-orchestration system built with Embabel Agent, reusable Skills and specification files, including a visual dashboard for active agents, tasks and next steps. Makan Sepehrifar presents Capability Mesh as an architectural response to agent integration, covering MCP, capability hierarchies, human-on-the-loop oversight, policy as code, observability and safety. Ana-Maria Mihalceanu closes with modern Java cryptography, HPKE and a hands-on post-quantum hybrid key-exchange demonstration for TLS 1.3. The programme is aimed at backend, platform, Java and AI engineers.",
+      "speakers": [
+        {
+          "name": "Ricky van Rijn",
+          "role": "Speaker",
+          "organization": "MetaFactory"
+        },
+        {
+          "name": "Makan Sepehrifar",
+          "role": "Speaker",
+          "organization": "Productboard"
+        },
+        {
+          "name": "Ana-Maria Mihalceanu",
+          "role": "Speaker",
+          "organization": "Oracle"
+        }
+      ],
+      "format": "in_person",
+      "location": "MetaFactory BV, Zekeringstraat 32 E, 1014 BS Amsterdam",
+      "registration_url": "https://www.meetup.com/nl-nl/amsterdam-java-user-group/events/317048407/",
+      "source_url": "https://www.meetup.com/nl-nl/amsterdam-java-user-group/events/317048407/"
+    },
+    {
+      "event_id": "evt-20261126-multi-agent-travel-adk",
+      "date": "2026-11-26",
+      "start_datetime": "2026-11-26T18:00:00+01:00",
+      "end_datetime": "2026-11-26T21:00:00+01:00",
+      "name": "Build a Multi-Agent Travel Assistant with Google ADK",
+      "type": "AI Agents",
+      "summary": "Hands-on hybrid workshop building a structured multi-agent travel assistant with Google ADK.",
+      "description": "PyLadies Amsterdam and KickstartAI host a practical workshop in which participants build a travel assistant from several cooperating agents using Google Agent Development Kit. The session moves beyond a single open-ended prompt and focuses on designing agent workflows that remain structured and dependable while still allowing useful model creativity. Batul Bombaywala guides the build, explains how to balance flexibility and control, and provides a public code repository. The evening includes dinner, the workshop, announcements and networking, with an online stream available for remote participants.",
+      "speakers": [
+        {
+          "name": "Batul Bombaywala",
+          "role": "Senior Data Scientist",
+          "organization": "bol"
+        }
+      ],
+      "format": "hybrid",
+      "location": "Waag Futurelab, Nieuwmarkt 4, 1012 CR Amsterdam + Online",
+      "registration_url": "https://www.meetup.com/nl-nl/pyladiesams/events/316978480/",
+      "source_url": "https://www.meetup.com/nl-nl/pyladiesams/events/316978480/"
+    },
+    {
+      "event_id": "evt-20261126-ai-nonprofits-data-drinks",
+      "date": "2026-11-26",
+      "start_datetime": "2026-11-26T17:30:00+01:00",
+      "end_datetime": "2026-11-26T21:00:00+01:00",
+      "name": "When Every Prediction Counts: How AI Helps Nonprofits",
+      "type": "Data & ML",
+      "summary": "Applied-AI cases from the Red Cross, Rainforest Alliance and Doctors Without Borders.",
+      "description": "This Data & Drinks edition examines how nonprofit organizations deploy AI when impact, safety and trust matter more than commercial optimization. The Netherlands Red Cross and Xomnia explain an open-source service that anonymizes, summarizes and classifies multilingual humanitarian feedback at scale. Rainforest Alliance discusses using AI to produce and target reliable training for farmers across different local contexts. Doctors Without Borders describes the foundations, governance and infrastructure behind its AI assistant, Copilot rollout and other field-facing solutions. The event includes three talks, food, drinks and discussion; capacity is limited and the listing may operate a waitlist.",
+      "speakers": [
+        {
+          "name": "Daan Gorsse",
+          "role": "Data Specialist",
+          "organization": "Netherlands Red Cross, 510"
+        },
+        {
+          "name": "Olaf de Graaff",
+          "role": "Machine Learning Engineer",
+          "organization": "Xomnia"
+        },
+        {
+          "name": "Daniel Uosukainen",
+          "role": "Manager Instructional Design",
+          "organization": "Rainforest Alliance"
+        },
+        {
+          "name": "Saana Sirkkala",
+          "role": "Manager Instructional Design",
+          "organization": "Rainforest Alliance"
+        },
+        {
+          "name": "Derek Loots",
+          "role": "AI Tech Lead",
+          "organization": "Médecins Sans Frontières Operational Centre Amsterdam"
+        }
+      ],
+      "format": "in_person",
+      "location": "Xomnia, Vierwindenstraat 149, 1013 LA Amsterdam",
+      "registration_url": "https://www.meetup.com/nl-nl/data-drinks/events/317173055/",
+      "source_url": "https://www.meetup.com/nl-nl/data-drinks/events/317173055/"
+    },
+    {
+      "event_id": "evt-20261126-data-thursday-governance",
+      "date": "2026-11-26",
+      "start_datetime": "2026-11-26T18:00:00+01:00",
+      "end_datetime": "2026-11-26T21:30:00+01:00",
+      "name": "Data Thursday: Automated Data Governance",
+      "type": "Data & ML",
+      "summary": "A practical hybrid session on replacing spreadsheet chaos with auditable, human-approved data workflows.",
+      "description": "Felicity Fan presents a production case in which a pan-European network of more than 850 community foundations replaced shared spreadsheet imports with an automated WordPress workflow. Contributors submit changes through a common interface; administrators receive notifications, review changes field by field and approve them before publication, while every action is logged. The talk explains the audit trail, human-in-the-loop approval pattern, data-quality controls and reusable governance architecture that reduced an update process from as much as three days to roughly three minutes of administrator work. The meetup is hybrid and includes discussion, pizza and networking.",
+      "speakers": [
+        {
+          "name": "Felicity Fan",
+          "role": "AI Automation Specialist",
+          "organization": "Cassini Technologies"
+        }
+      ],
+      "format": "hybrid",
+      "location": "B. Amsterdam B3, Johan Huizingalaan 400, Amsterdam + Online",
+      "registration_url": "https://www.meetup.com/nl-nl/data-thursday/events/312574917/",
+      "source_url": "https://www.meetup.com/nl-nl/data-thursday/events/312574917/"
+    },
+    {
+      "event_id": "evt-20261130-gpu-kernel-engineering",
+      "date": "2026-11-30",
+      "start_datetime": "2026-11-30T18:00:00+01:00",
+      "end_datetime": "2026-11-30T19:00:00+01:00",
+      "name": "Make Your GPU Earn Its Keep: A Kernel Engineering Deep Dive",
+      "type": "Data & ML",
+      "summary": "Technical online session on profiling and optimizing CUDA and PyTorch kernels for modern AI workloads.",
+      "description": "This AI Performance Engineering meetup gives Python and PyTorch practitioners a practical framework for finding GPU bottlenecks and deciding whether an optimization helped. Dr. Rajat Dandekar connects the roofline model to CUDA execution and the GPU memory hierarchy, then demonstrates how profiling informs coalesced memory access, tiling and tensor-core use. Matrix multiplication, attention and FlashAttention provide the workload context. Prior CUDA or C++ experience is not required. The organizer currently describes 30 November as the proposed new date and notes that speaker confirmation is pending, so attendees should recheck the page before joining.",
+      "speakers": [
+        {
+          "name": "Rajat Dandekar",
+          "role": "Co-founder and Kernel Engineering Instructor",
+          "organization": "Vizuara"
+        },
+        {
+          "name": "Chris Fregly",
+          "role": "Organizer",
+          "organization": "AI Performance Engineering Meetup"
+        },
+        {
+          "name": "Antje Barth",
+          "role": "Organizer",
+          "organization": "AI Performance Engineering Meetup"
+        }
+      ],
+      "format": "online",
+      "location": "Online via Zoom",
+      "registration_url": "https://www.meetup.com/nl-nl/ai-performance-engineering-amsterdam/events/317171533/",
+      "source_url": "https://www.meetup.com/nl-nl/ai-performance-engineering-amsterdam/events/317171533/"
+    },
+    {
+      "event_id": "evt-20261201-earth-virtual-expert",
+      "date": "2026-12-01",
+      "start_datetime": "2026-12-01T14:00:00+01:00",
+      "end_datetime": "2026-12-01T15:30:00+01:00",
+      "name": "An Agentic Platform for Earth Intelligence: Explore the Earth Virtual Expert",
+      "type": "Geospatial AI",
+      "summary": "Hands-on GeoAI workshop using an open-source Earth-observation agent, MCP tools and LangGraph.",
+      "description": "AI for Good introduces EVE, the Earth Virtual Expert developed by Pi School with ESA Φ-lab. The open-source platform combines an Earth-observation-adapted open-weight model, cited retrieval over peer-reviewed literature and a community-curated registry of EO tools exposed through the Model Context Protocol. Using a disaster-response scenario, participants query EVE through an API, call services such as GDACS disaster alerts and EFFIS wildfire data, inspect a traceable cited answer and connect the same tools to a LangGraph agent. The workshop also explains how practitioners can contribute tools and skills to the registry; no AI-engineering background is required.",
+      "speakers": [
+        {
+          "name": "Àlex Ramírez Atrio",
+          "role": "Senior Deep Learning Scientist",
+          "organization": "Pi School"
+        },
+        {
+          "name": "Nicolas Longepe",
+          "role": "Earth Observation Data Scientist",
+          "organization": "ESA Φ-lab, ESRIN"
+        },
+        {
+          "name": "Maria Antonia Brovelli",
+          "role": "Moderator and Professor",
+          "organization": "Politecnico di Milano"
+        },
+        {
+          "name": "Rohini Swaminathan",
+          "role": "Moderator, Climate and Environment Data Unit",
+          "organization": "UNICEF"
+        }
+      ],
+      "format": "online",
+      "location": "Online via AI for Good Neural Network",
+      "registration_url": "https://aiforgood.itu.int/event/an-agentic-platform-for-earth-intelligence-earth-virtual-experts-community-driven-model-context-protocol-registry/",
+      "source_url": "https://aiforgood.itu.int/event/an-agentic-platform-for-earth-intelligence-earth-virtual-experts-community-driven-model-context-protocol-registry/"
+    },
+    {
+      "event_id": "evt-20261203-ai-sdlc-collective-jug",
+      "date": "2026-12-03",
+      "start_datetime": "2026-12-03T18:00:00+01:00",
+      "end_datetime": "2026-12-03T21:00:00+01:00",
+      "name": "AI on the Software Development Life Cycle",
+      "type": "AI Agents",
+      "summary": "Three practitioner talks on durable processing, recoverable production agents and engineering knowledge in the agentic era.",
+      "description": "The AI Collective Netherlands and Amsterdam Java User Group bring together three engineering perspectives on using AI across the software-development lifecycle. Ronald Dehuysser covers distributed and durable background processing with JobRunr. Andrei Sulyz demonstrates how Spring AI, Temporal and Temporal Nexus can support long-running agents that recover from failures without repeating completed work and can share tools across independently deployed services. Pol Mor-Puigventós examines how teams retain judgement, mentorship, accountability and the reasoning behind decisions as agents take over more coding, investigation and review. The event includes food, drinks and discussion; places are limited and registration requires organizer approval.",
+      "speakers": [
+        {
+          "name": "Ronald Dehuysser",
+          "role": "Speaker",
+          "organization": "JobRunr"
+        },
+        {
+          "name": "Andrei Sulyz",
+          "role": "Speaker",
+          "organization": ""
+        },
+        {
+          "name": "Pol Mor-Puigventós",
+          "role": "Speaker",
+          "organization": ""
+        }
+      ],
+      "format": "in_person",
+      "location": "ABN AMRO, Gustav Mahlerlaan 10, 1082 PP Amsterdam",
+      "registration_url": "https://luma.com/aic-ne-12-3",
+      "source_url": "https://luma.com/aic-ne-12-3"
+    },
+    {
+      "event_id": "evt-20261204-google-gke-gemini",
+      "date": "2026-12-04",
+      "start_datetime": "2026-12-04T18:00:00+01:00",
+      "end_datetime": "2026-12-04T19:00:00+01:00",
+      "name": "AI Deep Dive with Google: Platform Engineering on GKE Using Gemini",
+      "type": "AI Agents",
+      "summary": "Google-led technical session on using Gemini across GKE and the agent-development lifecycle.",
+      "description": "This virtual AI Deep Dive moves beyond basic prompting to the engineering lifecycle for agentic systems on Google's stack. Olivier Bourgeois presents platform-engineering patterns for using Gemini with Google Kubernetes Engine and situates the workshop within a broader path from local Gemini CLI development through Agent Development Kit and Model Context Protocol integrations to secure, collaborative Agent-to-Agent systems deployed on Google Cloud Run. The session is intended for developers working with Kubernetes, cloud-native platforms or production AI applications.",
+      "speakers": [
+        {
+          "name": "Olivier Bourgeois",
+          "role": "Speaker",
+          "organization": "Google"
+        }
+      ],
+      "format": "online",
+      "location": "Online via AICamp",
+      "registration_url": "https://www.aicamp.ai/event/eventdetails/W2026120409",
+      "source_url": "https://www.aicamp.ai/event/eventdetails/W2026120409"
+    },
+    {
+      "event_id": "evt-20261209-durable-agent-execution",
+      "date": "2026-12-09",
+      "start_datetime": "2026-12-09T19:00:00+01:00",
+      "end_datetime": "2026-12-09T20:00:00+01:00",
+      "name": "AI Deep Dive: Durable Execution for Agents",
+      "type": "AI Agents",
+      "summary": "AWS and Diagrid session on recoverable, verifiable execution for long-running production agents.",
+      "description": "This virtual technical session examines how production agents can survive tool failures, timeouts, rate limits and redeployments without restarting completed work. Using Amazon Bedrock AgentCore for secure compute, identity, memory and model access, the speakers add Diagrid Catalyst as a durable-execution layer that checkpoints each step and resumes an interrupted run from its last completed action. The session also covers cryptographically signed, tamper-evident traces for auditability and shows how the approach can wrap existing Strands, LangGraph or Mastra applications. It is aimed at AI engineers, architects and platform teams, particularly in regulated environments.",
+      "speakers": [
+        {
+          "name": "Jean Malha",
+          "role": "Principal Specialist Solutions Architect",
+          "organization": "AWS"
+        },
+        {
+          "name": "Mark Fussell",
+          "role": "Co-founder and CEO",
+          "organization": "Diagrid"
+        },
+        {
+          "name": "Yaron Schneider",
+          "role": "Co-founder and CTO",
+          "organization": "Diagrid"
+        }
+      ],
+      "format": "online",
+      "location": "Online via AICamp",
+      "registration_url": "https://www.aicamp.ai/event/eventdetails/W2026120910",
+      "source_url": "https://www.aicamp.ai/event/eventdetails/W2026120910"
+    },
+    {
+      "event_id": "evt-20261216-ai-builders-amsterdam",
+      "date": "2026-12-16",
+      "start_datetime": "2026-12-16T17:30:00+01:00",
+      "end_datetime": "2026-12-16T21:00:00+01:00",
+      "name": "AI Builders Amsterdam - Dec 16",
+      "type": "AI Agents",
+      "summary": "Technical builder meetup on GenAI developer tools, APIs, RAG, agent frameworks and models.",
+      "description": "AI Builders hosts an Amsterdam technical meetup for people actively building with generative AI. The programme is aimed at developers, product practitioners, data professionals, machine-learning engineers and founders with basic LLM knowledge. Talks and demonstrations focus on current AI developer tools, APIs, retrieval-augmented generation, agent frameworks, techniques and models, followed by drinks and networking. The organizer currently leaves the individual talk slots and speakers to be announced. Tickets use a suggested-price model, with an approval-based student or bootstrapper option and food and drinks included.",
+      "speakers": [],
+      "format": "in_person",
+      "location": "StartDock Coworking Prins Hendrikkade, Prins Hendrikkade 21e, 1012 TL Amsterdam",
+      "registration_url": "https://luma.com/ams-dec16",
+      "source_url": "https://luma.com/ams-dec16"
     }
   ]
 }
