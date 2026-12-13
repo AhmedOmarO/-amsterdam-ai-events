@@ -1023,4 +1023,54 @@ LOCATION:StartDock Coworking Prins Hendrikkade\, Prins Hendrikkade 21e\, 1012 TL
 DESCRIPTION:Topic: AI Agents Price: €10 suggested / pay what you can\; student or bootstrapper ticket requires approval\n\nTechnical builder meetup on GenAI developer tools\, APIs\, RAG\, agent frameworks and models.\n\nRegistration: https://luma.com/ams-dec16 Source: https://luma.com/ams-dec16
 URL:https://luma.com/ams-dec16
 END:VEVENT
+BEGIN:VEVENT
+UID:openvalue-agentic-engineering-2026@amsai.events
+DTSTAMP:20261213T050000Z
+DTSTART:20261214T163000Z
+DTEND:20261214T200000Z
+SUMMARY:X-Mas AI Meetup: Agentic Engineering in Practice
+LOCATION:OpenValue\, Studio N\, Tractieweg 41\, Utrecht
+DESCRIPTION:Topic: AI Agents\nPrice: Free; waitlist\nRegistration: https://www.meetup.com/openvalue/events/317565934/
+URL:https://www.meetup.com/openvalue/events/317565934/
+END:VEVENT
+BEGIN:VEVENT
+UID:microsoft-durable-execution-foundry-2027@amsai.events
+DTSTAMP:20261213T050000Z
+DTSTART:20270106T190000Z
+DTEND:20270106T200000Z
+SUMMARY:Durable Execution for Any Agent on Microsoft Foundry
+LOCATION:Online via Microsoft Reactor
+DESCRIPTION:Topic: AI Agents\nPrice: No fee listed\nRegistration: https://developer.microsoft.com/en-us/reactor/events/27780/
+URL:https://developer.microsoft.com/en-us/reactor/events/27780/
+END:VEVENT
+BEGIN:VEVENT
+UID:data-ai-learning-week-2027@amsai.events
+DTSTAMP:20261213T050000Z
+DTSTART:20270104T100000Z
+DTEND:20270108T160000Z
+SUMMARY:Data & AI Learning Week 2027
+LOCATION:Online
+DESCRIPTION:Ten one-hour sessions at 11:00 and 16:00 CET each weekday. Topic: Data & ML / AI Agents. Price: Free. Registration: https://amsterdamdataacademy.com/events/data-ai-learning-week-2027/
+URL:https://amsterdamdataacademy.com/events/data-ai-learning-week-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:illc-ai-impact-safety-2027@amsai.events
+DTSTAMP:20261213T050000Z
+DTSTART:20270108T143000Z
+DTEND:20270108T153000Z
+SUMMARY:AI Impact Discussion: AI Safety\, Interpretability and Governance
+LOCATION:ILLC Common Room F1.21\, Science Park 107\, Amsterdam
+DESCRIPTION:Topic: Responsible AI. End time is not published; 16:30 CET is provisional. Price: No fee listed. Details: https://www.illc.uva.nl/NewsandEvents/Events/Upcoming-Events/
+URL:https://www.illc.uva.nl/NewsandEvents/Events/Upcoming-Events/
+END:VEVENT
+BEGIN:VEVENT
+UID:n8n-microsoft-agent365-workshop-2027@amsai.events
+DTSTAMP:20261213T050000Z
+DTSTART:20270111T150000Z
+DTEND:20270111T173000Z
+SUMMARY:n8n Workshop: Build Agentic Workflows with Microsoft Agent 365 and n8n
+LOCATION:StartDock Coworking Prins Hendrikkade\, Amsterdam
+DESCRIPTION:Topic: AI Agents. Price: No fee listed. Registration: https://luma.com/n8n-vup6
+URL:https://luma.com/n8n-vup6
+END:VEVENT
 END:VCALENDAR
