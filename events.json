@@ -1970,6 +1970,170 @@
       "location": "StartDock Coworking Prins Hendrikkade, Prins Hendrikkade 21e, 1012 TL Amsterdam",
       "registration_url": "https://luma.com/ams-dec16",
       "source_url": "https://luma.com/ams-dec16"
+    },
+    {
+      "event_id": "evt-20261214-openvalue-agentic-engineering",
+      "date": "2026-12-14",
+      "start_datetime": "2026-12-14T17:30:00+01:00",
+      "end_datetime": "2026-12-14T21:00:00+01:00",
+      "name": "X-Mas AI Meetup: Agentic Engineering in Practice",
+      "type": "AI Agents",
+      "summary": "Three production-focused talks on agent-written software, observability and sovereign on-premises AI.",
+      "description": "OpenValue Utrecht hosts three English-language engineering talks grounded in production experience. Bert Jan Schrijver examines how coding agents change specifications, review and verification, including lessons from granting an agent production access. Maik Kingma focuses on the operational bottlenecks created when agents generate more software, explaining why observability, platforms and feedback loops must scale alongside agent use. Miel van Welzen presents a Dutch National Police pilot running open-weight models and agentic workflows on private datacenter infrastructure with Kubernetes, LiteLLM, OpenCode and OpenSpec, including measured performance and cost considerations. The programme includes dinner, talks and networking. Registration has reached capacity, but Meetup offers a usable waitlist.",
+      "speakers": [
+        {
+          "name": "Bert Jan Schrijver",
+          "role": "CTO",
+          "organization": "OpenValue Group"
+        },
+        {
+          "name": "Maik Kingma",
+          "role": "Founder and Director",
+          "organization": "OpenValue AI"
+        },
+        {
+          "name": "Miel van Welzen",
+          "role": "Software Engineer",
+          "organization": "JPoint"
+        }
+      ],
+      "format": "in_person",
+      "location": "OpenValue, Studio N, Tractieweg 41, 3534 AP Utrecht, Netherlands",
+      "registration_url": "https://www.meetup.com/openvalue/events/317565934/",
+      "source_url": "https://www.meetup.com/openvalue/events/317565934/"
+    },
+    {
+      "event_id": "evt-20270106-microsoft-durable-execution-foundry",
+      "date": "2027-01-06",
+      "start_datetime": "2027-01-06T20:00:00+01:00",
+      "end_datetime": "2027-01-06T21:00:00+01:00",
+      "name": "Durable Execution for Any Agent on Microsoft Foundry",
+      "type": "AI Agents",
+      "summary": "Microsoft and Diagrid show how checkpointing and deterministic replay make agent workflows recoverable.",
+      "description": "This Microsoft Reactor livestream shows how to make long-running, stateful agents resilient when a multi-step task crashes or restarts. The speakers demonstrate durable execution for Microsoft Agent Framework agents using Dapr and Diagrid, with checkpointed steps, persistent memory, pub/sub communication and deployment to Azure Kubernetes Service. The session also explains deterministic replay, storing workflow state in an Azure database such as PostgreSQL, and applying a common durable-execution layer across Microsoft Agent Framework, LangGraph and CrewAI workloads hosted on Microsoft Foundry.",
+      "speakers": [
+        {
+          "name": "Mark Fussell",
+          "role": "Co-Founder",
+          "organization": "Diagrid"
+        },
+        {
+          "name": "Yaron Schneider",
+          "role": "Chief Technology Officer and Co-Founder",
+          "organization": "Diagrid"
+        }
+      ],
+      "format": "online",
+      "location": "Online via Microsoft Reactor",
+      "registration_url": "https://developer.microsoft.com/en-us/reactor/events/27780/",
+      "source_url": "https://developer.microsoft.com/en-us/reactor/events/27780/"
+    },
+    {
+      "event_id": "evt-20270104-data-ai-learning-week",
+      "date": "2027-01-04",
+      "start_datetime": "2027-01-04T11:00:00+01:00",
+      "end_datetime": "2027-01-08T17:00:00+01:00",
+      "name": "Data & AI Learning Week 2027",
+      "type": "Data & ML",
+      "summary": "Ten free live webinars covering agents, RAG, analytics, governance, AI literacy and strategy.",
+      "description": "Amsterdam Data Academy runs ten live, one-hour webinars across five weekdays, with sessions at 11:00 and 16:00 Europe/Amsterdam. The programme covers AI literacy and limitations, practical prompt engineering, building a first AI agent, retrieval-augmented generation over private documents, Power BI dashboard creation, data storytelling, AI governance and the EU AI Act, organizational AI strategy, digital sovereignty, and practical workplace assistants. Each session includes approximately 45 minutes of instruction and 15 minutes for questions. Registration is free, participants can select any subset of sessions, and no prior knowledge is required.",
+      "speakers": [
+        {
+          "name": "Marta Strykowska",
+          "role": "Trainer",
+          "organization": "Amsterdam Data Academy"
+        },
+        {
+          "name": "Johanna Ott",
+          "role": "Trainer",
+          "organization": "Amsterdam Data Academy"
+        },
+        {
+          "name": "Marek Durcek",
+          "role": "Trainer",
+          "organization": "Amsterdam Data Academy"
+        },
+        {
+          "name": "Akos Steger",
+          "role": "Trainer",
+          "organization": "Amsterdam Data Academy"
+        },
+        {
+          "name": "Ben Galili",
+          "role": "Trainer",
+          "organization": "Amsterdam Data Academy"
+        },
+        {
+          "name": "Steven Nijman",
+          "role": "Trainer",
+          "organization": "Amsterdam Data Academy"
+        },
+        {
+          "name": "Hanan ElNaghy",
+          "role": "Trainer",
+          "organization": "Amsterdam Data Academy"
+        },
+        {
+          "name": "Arthur Vankan",
+          "role": "Trainer",
+          "organization": "Amsterdam Data Academy"
+        },
+        {
+          "name": "Alessandro Vozza",
+          "role": "Trainer",
+          "organization": "Amsterdam Data Academy"
+        },
+        {
+          "name": "Andreas Chitos",
+          "role": "Trainer",
+          "organization": "Amsterdam Data Academy"
+        }
+      ],
+      "format": "online",
+      "location": "Online",
+      "registration_url": "https://amsterdamdataacademy.com/events/data-ai-learning-week-2027/",
+      "source_url": "https://amsterdamdataacademy.com/events/data-ai-learning-week-2027/"
+    },
+    {
+      "event_id": "evt-20270108-illc-ai-impact-safety",
+      "date": "2027-01-08",
+      "start_datetime": "2027-01-08T15:30:00+01:00",
+      "end_datetime": "2027-01-08T16:30:00+01:00",
+      "name": "AI Impact Discussion: AI Safety, Interpretability and Governance",
+      "type": "Responsible AI",
+      "summary": "An ILLC research discussion on AI safety, interpretability and governance.",
+      "description": "The University of Amsterdam's Institute for Logic, Language and Computation hosts an AI Impact Discussion focused on how ILLC research contributes to AI safety, interpretability and governance. The in-person session takes place in the ILLC Common Room at Science Park 107. The organizer publishes a 15:30 start time but no end time; the calendar uses a provisional one-hour duration and should be corrected if ILLC later publishes an ending time. Interested attendees can contact the listed ILLC organizer for participation details.",
+      "speakers": [],
+      "format": "in_person",
+      "location": "ILLC Common Room F1.21, Science Park 107, Amsterdam",
+      "registration_url": "https://www.illc.uva.nl/NewsandEvents/Events/Upcoming-Events/",
+      "source_url": "https://www.illc.uva.nl/NewsandEvents/Events/Upcoming-Events/"
+    },
+    {
+      "event_id": "evt-20270111-n8n-microsoft-agent365-workshop",
+      "date": "2027-01-11",
+      "start_datetime": "2027-01-11T16:00:00+01:00",
+      "end_datetime": "2027-01-11T18:30:00+01:00",
+      "name": "n8n Workshop: Build Agentic Workflows with Microsoft Agent 365 and n8n",
+      "type": "AI Agents",
+      "summary": "A live workshop on building secure, useful agentic workflows with n8n and Microsoft technology.",
+      "description": "This Amsterdam workshop is designed for business owners, decision makers and practitioners seeking practical AI automation. Over two and a half hours, the hosts explain how n8n and Microsoft technologies fit together, why secure and sovereign infrastructure matters, and how to move from an automation idea to a running workflow. Microsoft Field CTO Oliver Dörr presents the strategic technology benefits of combining Microsoft and n8n, followed by a live end-to-end workflow build, practical first steps for adoption, food, drinks and networking. The organizer states that no technical background is required and that places are limited.",
+      "speakers": [
+        {
+          "name": "Oliver Dörr",
+          "role": "Field CTO",
+          "organization": "Microsoft"
+        },
+        {
+          "name": "Marrallisa Kreijkes",
+          "role": "Founder and n8n Ambassador",
+          "organization": "Viralistic"
+        }
+      ],
+      "format": "in_person",
+      "location": "StartDock Coworking Prins Hendrikkade, Prins Hendrikkade 21e, 1012 TL Amsterdam, Netherlands",
+      "registration_url": "https://luma.com/n8n-vup6",
+      "source_url": "https://luma.com/n8n-vup6"
     }
   ]
 }
