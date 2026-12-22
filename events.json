@@ -2134,6 +2134,291 @@
       "location": "StartDock Coworking Prins Hendrikkade, Prins Hendrikkade 21e, 1012 TL Amsterdam, Netherlands",
       "registration_url": "https://luma.com/n8n-vup6",
       "source_url": "https://luma.com/n8n-vup6"
+    },
+    {
+      "event_id": "evt-20270114-mcp-agents-skills",
+      "date": "2027-01-14",
+      "start_datetime": "2027-01-14T18:00:00+01:00",
+      "end_datetime": "2027-01-14T20:00:00+01:00",
+      "name": "MCP, Agents and Skills Meetup",
+      "type": "AI Agents",
+      "summary": "Four talks on production AI agents, system-level evaluation, parallel coding workflows and adaptive memory.",
+      "description": "Voxel51's virtual AI meetup features four engineering talks. Andrei Shakirin builds up a Spring AI example from a chat client through retrieval, memory, tools and MCP, then shows how to test results, monitor calls and costs, scale concurrent execution and enforce tool authorization. Dipen Chawla explains how to evaluate agent trajectories, tool use, grounding, state, policy compliance and efficiency as well as outputs, with regression gates and calibration of model-based judges. John Adib presents lessons coordinating over ten coding agents, from task briefs through pull requests and evidence-based review, including costly mistakes and verification bottlenecks. Adonai Vera explores how visual-data agents decide what context to retain, revise or discard, and use feedback to improve decisions. Attendees register for the Zoom session via the meetup page.",
+      "speakers": [
+        {
+          "name": "Andrei Shakirin",
+          "role": "Solutions Architect",
+          "organization": "Amazon Web Services"
+        },
+        {
+          "name": "Dipen Chawla",
+          "role": "AI engineer and researcher",
+          "organization": ""
+        },
+        {
+          "name": "John Adib",
+          "role": "Engineering Manager",
+          "organization": "Zapp"
+        },
+        {
+          "name": "Adonai Vera",
+          "role": "Machine Learning Engineer and Developer Relations",
+          "organization": "Voxel51"
+        }
+      ],
+      "format": "online",
+      "location": "Online via Zoom",
+      "registration_url": "https://www.meetup.com/nl-nl/amsterdam-ai-machine-learning-and-computer-vision-meetup/events/317403957/",
+      "source_url": "https://www.meetup.com/nl-nl/amsterdam-ai-machine-learning-and-computer-vision-meetup/events/317403957/"
+    },
+    {
+      "event_id": "evt-20270113-physical-ai-general-purpose-robots",
+      "date": "2027-01-13",
+      "start_datetime": "2027-01-13T18:00:00+01:00",
+      "end_datetime": "2027-01-13T20:00:00+01:00",
+      "name": "Physical AI Meetup: General Purpose Robots",
+      "type": "Data & ML",
+      "summary": "Production robotics, agricultural field systems, robot learning datasets and multimodal infrastructure.",
+      "description": "The virtual Physical AI series examines how deployed single-purpose robots inform broader robot capabilities. Saad Mahboob discusses acceptance testing of vision-guided grocery picking systems, distinguishing item-level metrics from end-to-end order performance and identifying bottlenecks. Volkan Isler surveys field robotics in fruit production and crop maintenance and describes shared farm computing for perception and planning. Dan Gural traces the progression from small demonstration datasets to cross-robot datasets and vision-language-action policies, then examines how simulation, human video and deployed fleets contribute data; he demonstrates inspection of DROID in Voxel51. Justin Hodges discusses infrastructure for multimodal training, simulation and rapid iteration in robotics. The session is online via Zoom, with registration linked from Meetup.",
+      "speakers": [
+        {
+          "name": "Saad Mahboob",
+          "role": "Senior Robotics Engineer",
+          "organization": ""
+        },
+        {
+          "name": "Volkan Isler",
+          "role": "Rajaram Family Professor of Computer Science",
+          "organization": "University of Texas at Austin"
+        },
+        {
+          "name": "Dan Gural",
+          "role": "Technical Partnerships Lead",
+          "organization": "Voxel51"
+        },
+        {
+          "name": "Justin Hodges",
+          "role": "Head of Physical AI",
+          "organization": "CoreWeave"
+        }
+      ],
+      "format": "online",
+      "location": "Online via Zoom",
+      "registration_url": "https://www.meetup.com/ai-robotics-machine-learning-digital-education/events/317750250/",
+      "source_url": "https://www.meetup.com/ai-robotics-machine-learning-digital-education/events/317750250/"
+    },
+    {
+      "event_id": "evt-20270118-microsoft-helpdesk-agent",
+      "date": "2027-01-18",
+      "start_datetime": "2027-01-18T10:30:00+01:00",
+      "end_datetime": "2027-01-18T11:30:00+01:00",
+      "name": "From Demo to Production: Build an AI Helpdesk Agent with Copilot Studio, MCP, Skills",
+      "type": "AI Agents",
+      "summary": "Live demonstration of an enterprise helpdesk agent with Copilot Studio, MCP, skills and evaluations.",
+      "description": "Microsoft Reactor presents an English-language livestream for building a reliable employee helpdesk assistant. The demonstration grounds answers in organizational knowledge and policies, connects business tools using a custom Python MCP server, and creates and tracks support tickets through conversation. It also shows reusable skills for standardized workflows, evaluations for detecting unreliable answers and improving performance, and deployment to Microsoft Teams. The presenters address production requirements including security, governance and monitoring, giving participants a practical implementation outline for agents that execute business processes.",
+      "speakers": [
+        {
+          "name": "Mahender Pal",
+          "role": "Microsoft MVP and principal consultant",
+          "organization": ""
+        },
+        {
+          "name": "Sandeep Mishra",
+          "role": "Microsoft MVP and principal consultant",
+          "organization": ""
+        }
+      ],
+      "format": "online",
+      "location": "Online via Microsoft Reactor",
+      "registration_url": "https://developer.microsoft.com/en-us/reactor/events/27959/",
+      "source_url": "https://developer.microsoft.com/en-us/reactor/events/27959/"
+    },
+    {
+      "event_id": "evt-20270114-accelerator-networks-retail-data",
+      "date": "2027-01-14",
+      "start_datetime": "2027-01-14T18:00:00+01:00",
+      "end_datetime": "2027-01-14T21:30:00+01:00",
+      "name": "Accelerator Networks #1: Agentic Engineering en Data Science in de retailpraktijk",
+      "type": "Data & ML",
+      "summary": "Two retail cases on subscription churn analysis with agents and product-level promotional cannibalization and halo effects.",
+      "description": "Accelerator Networks launches its Dutch-language community for business, data and AI professionals with an evening of applied retail case studies, food and networking. Robin van der Pols and Auke Derksen describe how GrandVision answered a subscription churn and financial-impact question in six weeks using one engineer directing an AI coding agent, including the roles of business definitions, human judgment and scaling the workflow to a team. Longhow Lam demonstrates practical embedding techniques for identifying products whose sales influence each other, with examples from retail promotion planning and an agent that makes the findings usable for planners. The two talks run from 19:00 to 20:45 with a break. The registration page is full but offers a waitlist; the venue block says Wibautstraat 137H, fourth floor, while the event text gives 137C, so attendees should confirm the entrance with the organizer.",
+      "speakers": [
+        {
+          "name": "Alexander Oude Elferink",
+          "role": "Event introduction",
+          "organization": "Always Be Learning"
+        },
+        {
+          "name": "Robin van der Pols",
+          "role": "Business Development Director",
+          "organization": "GrandVision Benelux"
+        },
+        {
+          "name": "Auke Derksen",
+          "role": "Head of Data & AI",
+          "organization": "Always Be Learning"
+        },
+        {
+          "name": "Longhow Lam",
+          "role": "Freelance Data Scientist",
+          "organization": ""
+        }
+      ],
+      "format": "in_person",
+      "location": "Always Be Learning, Wibautstraat 137H, 4th floor, 1097 DN Amsterdam, Netherlands",
+      "registration_url": "https://luma.com/wnlaxwo2",
+      "source_url": "https://luma.com/wnlaxwo2"
+    },
+    {
+      "event_id": "evt-20270118-vllm-speculative-decoding",
+      "date": "2027-01-18",
+      "start_datetime": "2027-01-18T18:00:00+01:00",
+      "end_datetime": "2027-01-18T19:00:00+01:00",
+      "name": "Faster Tokens with vLLM: Speculative Decoding and Speculators",
+      "type": "Data & ML",
+      "summary": "Red Hat AI engineers explain speculative decoding in vLLM and the development of draft models.",
+      "description": "The AI Performance Engineering meetup focuses on reducing LLM generation latency through speculative decoding. After introductions by Chris Fregly and Antje Barth, Megan Flynn explains the mechanism of proposing tokens with draft models, verification by vLLM and when the added computation yields performance gains. Helen Zhao shares practical lessons from Speculators on constructing, testing and serving draft models. The technical session concludes with audience questions; the organizers plan to record it for their YouTube channel. Participants RSVP through Meetup for Zoom access.",
+      "speakers": [
+        {
+          "name": "Chris Fregly",
+          "role": "Meetup host",
+          "organization": "AI Performance Engineering"
+        },
+        {
+          "name": "Antje Barth",
+          "role": "Meetup host",
+          "organization": "AI Performance Engineering"
+        },
+        {
+          "name": "Megan Flynn",
+          "role": "Speaker",
+          "organization": "Red Hat AI"
+        },
+        {
+          "name": "Helen Zhao",
+          "role": "Speaker",
+          "organization": "Red Hat AI"
+        }
+      ],
+      "format": "online",
+      "location": "Online via Zoom",
+      "registration_url": "https://www.meetup.com/nl-nl/ai-performance-engineering-amsterdam/events/317638230/",
+      "source_url": "https://www.meetup.com/nl-nl/ai-performance-engineering-amsterdam/events/317638230/"
+    },
+    {
+      "event_id": "evt-20270112-uva-ai-labor-academia",
+      "date": "2027-01-12",
+      "start_datetime": "2027-01-12T12:00:00+01:00",
+      "end_datetime": "2027-01-12T13:00:00+01:00",
+      "name": "AI, Labor and the Future of Academia",
+      "type": "Responsible AI",
+      "summary": "A university lecture on AI-driven research, intellectual labor, education and the role of universities.",
+      "description": "Timo Stein opens a University of Amsterdam AI lecture series by examining how widely accessible machine intelligence could transform research, teaching and intellectual work. He uses recent examples from psychology, mathematics, structural biology and personalized tutoring to consider how scientific discovery might accelerate even as the economic value of some human expertise declines. The lecture discusses AI safety, distribution of automation benefits and the role universities could play in advancing scientific understanding and lifelong learning. The organizer lists an in-person lecture at Roeterseilandcampus; no participation fee is stated.",
+      "speakers": [
+        {
+          "name": "Timo Stein",
+          "role": "Assistant Professor",
+          "organization": "University of Amsterdam"
+        }
+      ],
+      "format": "in_person",
+      "location": "UvA Roeterseilandcampus, Building G, room G1.22, Nieuwe Achtergracht 129-B, 1018 WS Amsterdam, Netherlands",
+      "registration_url": "https://psyres.uva.nl/event/2027/ai-labor-and-the-future-of-academia",
+      "source_url": "https://psyres.uva.nl/event/2027/ai-labor-and-the-future-of-academia"
+    },
+    {
+      "event_id": "evt-20270107-maven-react-reflection-planning",
+      "date": "2027-01-07",
+      "start_datetime": "2027-01-07T17:00:00+01:00",
+      "end_datetime": "2027-01-07T17:30:00+01:00",
+      "name": "How to Build AI Agents with ReAct, Reflection and Planning",
+      "type": "AI Agents",
+      "summary": "Code-focused comparison of three agent patterns and the failures each architecture can introduce.",
+      "description": "In this free Maven Lightning Lesson, Stefan Jansen compares ReAct, reflection and planning through concrete agent loops. Participants inspect how each pattern supplies context, permits actions and decides whether to continue, stop or revise. The session relates architecture choices to task requirements, tool calls, revision, multi-step coordination and verification. Examples of failure modes include duplicated tool calls, ineffective self-critique and outdated plans. The aim is to select the simplest suitable pattern and define checks for its risks rather than adding unnecessary loops. The lesson is live on Zoom and a recording is available afterward.",
+      "speakers": [
+        {
+          "name": "Stefan Jansen",
+          "role": "Founder",
+          "organization": "Applied AI"
+        }
+      ],
+      "format": "online",
+      "location": "Online via Maven (Zoom)",
+      "registration_url": "https://maven.com/p/c08373",
+      "source_url": "https://maven.com/p/c08373"
+    },
+    {
+      "event_id": "evt-20270112-maven-ship-ai-app",
+      "date": "2027-01-12",
+      "start_datetime": "2027-01-12T17:00:00+01:00",
+      "end_datetime": "2027-01-12T18:00:00+01:00",
+      "name": "Ship Your AI App",
+      "type": "Data & ML",
+      "summary": "A code-first lesson moving a notebook AI prototype into a deployed FastAPI service.",
+      "description": "Alexey Grigorev of DataTalks.Club leads a free one-hour Maven session demonstrating the minimum work required to move a functioning AI prototype beyond a notebook. He selects the service code and configuration, exposes a FastAPI endpoint, tests the responses and deploys the example to an accessible URL. A post-deployment smoke test illustrates how to validate the service from the user's perspective and identify what changes when software runs outside a local development environment. The lesson is live on Zoom and will be recorded.",
+      "speakers": [
+        {
+          "name": "Alexey Grigorev",
+          "role": "Founder, ML Engineer and Author",
+          "organization": "DataTalks.Club"
+        }
+      ],
+      "format": "online",
+      "location": "Online via Maven (Zoom)",
+      "registration_url": "https://maven.com/p/f106f9/ship-your-ai-app",
+      "source_url": "https://maven.com/p/f106f9/ship-your-ai-app"
+    },
+    {
+      "event_id": "evt-20261222-maven-always-on-agents",
+      "date": "2026-12-22",
+      "start_datetime": "2026-12-22T22:00:00+01:00",
+      "end_datetime": "2026-12-22T22:45:00+01:00",
+      "name": "Orchestrating Real Work with Always-On Agents",
+      "type": "AI Agents",
+      "summary": "Practical architectures and operational trade-offs for autonomous agents that continue working across tasks.",
+      "description": "Eleanor Berger and Hugo Bowne-Anderson present a free Maven lesson on continuously running agents for administrative, research, creative and engineering work. They contrast available approaches including Grok Bot, Hermes, OpenClaw, Dots, Muse and custom implementations, outlining how to choose among them and manage operational trade-offs. The session examines persistent memory, reusable skills, MCP tools, script-led workflows and maintenance agents as ways to control context, upkeep and costs. Participants gain practical guidance for delegating work without supervising every step. The lesson is live via Zoom with a recording afterward.",
+      "speakers": [
+        {
+          "name": "Eleanor Berger",
+          "role": "Member of Technical Staff",
+          "organization": "Jimini Health"
+        },
+        {
+          "name": "Hugo Bowne-Anderson",
+          "role": "AI and data consultant, educator",
+          "organization": "Vanishing Gradients"
+        }
+      ],
+      "format": "online",
+      "location": "Online via Maven (Zoom)",
+      "registration_url": "https://maven.com/p/01b9c0/orchestrating-real-work-with-always-on-agents",
+      "source_url": "https://maven.com/p/01b9c0/orchestrating-real-work-with-always-on-agents"
+    },
+    {
+      "event_id": "evt-20270113-maven-multiplayer-ai-workspace",
+      "date": "2027-01-13",
+      "start_datetime": "2027-01-13T22:00:00+01:00",
+      "end_datetime": "2027-01-13T23:00:00+01:00",
+      "name": "Build Your Own Multiplayer AI Workspace",
+      "type": "AI Agents",
+      "summary": "An architecture for collaboration between humans and AI agents using shared context, memory and permissions.",
+      "description": "Eleanor Berger and Hugo Bowne-Anderson explain how teams can replace isolated agent chats with a common workspace where people, personal agents and a shared persistent agent coordinate through group messaging and MCP. Using their own UBIK collaboration system as an architecture example, they cover shared records of decisions, lessons and context; tool access for research and task creation; and coordination using identities, permission boundaries and human approval. Attendees learn how to begin designing a similar workspace and reduce manual context transfer across tools. The free Maven session takes place live on Zoom and a recording is provided afterward.",
+      "speakers": [
+        {
+          "name": "Eleanor Berger",
+          "role": "Member of Technical Staff",
+          "organization": "Jimini Health"
+        },
+        {
+          "name": "Hugo Bowne-Anderson",
+          "role": "AI and data consultant, educator",
+          "organization": "Vanishing Gradients"
+        }
+      ],
+      "format": "online",
+      "location": "Online via Maven (Zoom)",
+      "registration_url": "https://maven.com/p/f51ba8/build-your-own-multiplayer-ai-workspace",
+      "source_url": "https://maven.com/p/f51ba8/build-your-own-multiplayer-ai-workspace"
     }
   ]
 }
