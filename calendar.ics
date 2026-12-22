@@ -1073,4 +1073,140 @@ LOCATION:StartDock Coworking Prins Hendrikkade\, Amsterdam
 DESCRIPTION:Topic: AI Agents. Price: No fee listed. Registration: https://luma.com/n8n-vup6
 URL:https://luma.com/n8n-vup6
 END:VEVENT
+BEGIN:VEVENT
+UID:evt-20270114-mcp-agents-skills@amsai.events
+DTSTAMP:20261222T030000Z
+DTSTART:20270114T170000Z
+DTEND:20270114T190000Z
+SUMMARY:MCP\, Agents and Skills Meetup
+LOCATION:Online via Zoom
+DESCRIPTION:Topic: AI Agents\nPrice: No fee listed\nFour talks on productio
+ n AI agents\, system-level evaluation\, parallel coding workflows and adap
+ tive memory.\nRegistration: https://www.meetup.com/nl-nl/amsterdam-ai-mach
+ ine-learning-and-computer-vision-meetup/events/317403957/
+URL:https://www.meetup.com/nl-nl/amsterdam-ai-machine-learning-and-computer
+ -vision-meetup/events/317403957/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-20270113-physical-ai-general-purpose-robots@amsai.events
+DTSTAMP:20261222T030000Z
+DTSTART:20270113T170000Z
+DTEND:20270113T190000Z
+SUMMARY:Physical AI Meetup: General Purpose Robots
+LOCATION:Online via Zoom
+DESCRIPTION:Topic: Data & ML\nPrice: No fee listed\nProduction robotics\, a
+ gricultural field systems\, robot learning datasets and multimodal infrast
+ ructure.\nRegistration: https://www.meetup.com/ai-robotics-machine-learnin
+ g-digital-education/events/317750250/
+URL:https://www.meetup.com/ai-robotics-machine-learning-digital-education/e
+ vents/317750250/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-20270118-microsoft-helpdesk-agent@amsai.events
+DTSTAMP:20261222T030000Z
+DTSTART:20270118T093000Z
+DTEND:20270118T103000Z
+SUMMARY:From Demo to Production: Build an AI Helpdesk Agent with Copilot St
+ udio\, MCP\, Skills
+LOCATION:Online via Microsoft Reactor
+DESCRIPTION:Topic: AI Agents\nPrice: No fee listed\nLive demonstration of a
+ n enterprise helpdesk agent with Copilot Studio\, MCP\, skills and evaluat
+ ions.\nRegistration: https://developer.microsoft.com/en-us/reactor/events/
+ 27959/
+URL:https://developer.microsoft.com/en-us/reactor/events/27959/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-20270114-accelerator-networks-retail-data@amsai.events
+DTSTAMP:20261222T030000Z
+DTSTART:20270114T170000Z
+DTEND:20270114T203000Z
+SUMMARY:Accelerator Networks #1: Agentic Engineering en Data Science in de 
+ retailpraktijk
+LOCATION:Always Be Learning\, Wibautstraat 137H\, 4th floor\, 1097 DN Amste
+ rdam\, Netherlands
+DESCRIPTION:Topic: Data & ML\nPrice: No fee listed\; waitlist only\nTwo ret
+ ail cases on subscription churn analysis with agents and product-level pro
+ motional cannibalization and halo effects.\nRegistration: https://luma.com
+ /wnlaxwo2
+URL:https://luma.com/wnlaxwo2
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-20270118-vllm-speculative-decoding@amsai.events
+DTSTAMP:20261222T030000Z
+DTSTART:20270118T170000Z
+DTEND:20270118T180000Z
+SUMMARY:Faster Tokens with vLLM: Speculative Decoding and Speculators
+LOCATION:Online via Zoom
+DESCRIPTION:Topic: Data & ML\nPrice: No fee listed\nRed Hat AI engineers ex
+ plain speculative decoding in vLLM and the development of draft models.\nR
+ egistration: https://www.meetup.com/nl-nl/ai-performance-engineering-amste
+ rdam/events/317638230/
+URL:https://www.meetup.com/nl-nl/ai-performance-engineering-amsterdam/event
+ s/317638230/
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-20270112-uva-ai-labor-academia@amsai.events
+DTSTAMP:20261222T030000Z
+DTSTART:20270112T110000Z
+DTEND:20270112T120000Z
+SUMMARY:AI\, Labor and the Future of Academia
+LOCATION:UvA Roeterseilandcampus\, Building G\, room G1.22\, Nieuwe Achterg
+ racht 129-B\, 1018 WS Amsterdam\, Netherlands
+DESCRIPTION:Topic: Responsible AI\nPrice: No fee listed\nA university lectu
+ re on AI-driven research\, intellectual labor\, education and the role of 
+ universities.\nRegistration: https://psyres.uva.nl/event/2027/ai-labor-and
+ -the-future-of-academia
+URL:https://psyres.uva.nl/event/2027/ai-labor-and-the-future-of-academia
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-20270107-maven-react-reflection-planning@amsai.events
+DTSTAMP:20261222T030000Z
+DTSTART:20270107T160000Z
+DTEND:20270107T163000Z
+SUMMARY:How to Build AI Agents with ReAct\, Reflection and Planning
+LOCATION:Online via Maven (Zoom)
+DESCRIPTION:Topic: AI Agents\nPrice: Free\nCode-focused comparison of three
+  agent patterns and the failures each architecture can introduce.\nRegistr
+ ation: https://maven.com/p/c08373
+URL:https://maven.com/p/c08373
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-20270112-maven-ship-ai-app@amsai.events
+DTSTAMP:20261222T030000Z
+DTSTART:20270112T160000Z
+DTEND:20270112T170000Z
+SUMMARY:Ship Your AI App
+LOCATION:Online via Maven (Zoom)
+DESCRIPTION:Topic: Data & ML\nPrice: Free\nA code-first lesson moving a not
+ ebook AI prototype into a deployed FastAPI service.\nRegistration: https:/
+ /maven.com/p/f106f9/ship-your-ai-app
+URL:https://maven.com/p/f106f9/ship-your-ai-app
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-20261222-maven-always-on-agents@amsai.events
+DTSTAMP:20261222T030000Z
+DTSTART:20261222T210000Z
+DTEND:20261222T214500Z
+SUMMARY:Orchestrating Real Work with Always-On Agents
+LOCATION:Online via Maven (Zoom)
+DESCRIPTION:Topic: AI Agents\nPrice: Free\nPractical architectures and oper
+ ational trade-offs for autonomous agents that continue working across task
+ s.\nRegistration: https://maven.com/p/01b9c0/orchestrating-real-work-with-
+ always-on-agents
+URL:https://maven.com/p/01b9c0/orchestrating-real-work-with-always-on-agent
+ s
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-20270113-maven-multiplayer-ai-workspace@amsai.events
+DTSTAMP:20261222T030000Z
+DTSTART:20270113T210000Z
+DTEND:20270113T220000Z
+SUMMARY:Build Your Own Multiplayer AI Workspace
+LOCATION:Online via Maven (Zoom)
+DESCRIPTION:Topic: AI Agents\nPrice: Free\nAn architecture for collaboratio
+ n between humans and AI agents using shared context\, memory and permissio
+ ns.\nRegistration: https://maven.com/p/f51ba8/build-your-own-multiplayer-a
+ i-workspace
+URL:https://maven.com/p/f51ba8/build-your-own-multiplayer-ai-workspace
+END:VEVENT
 END:VCALENDAR
