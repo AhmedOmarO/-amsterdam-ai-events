@@ -2419,6 +2419,338 @@
       "location": "Online via Maven (Zoom)",
       "registration_url": "https://maven.com/p/f51ba8/build-your-own-multiplayer-ai-workspace",
       "source_url": "https://maven.com/p/f51ba8/build-your-own-multiplayer-ai-workspace"
+    },
+    {
+      "event_id": "evt-20270121-booking-night-ai",
+      "date": "2027-01-21",
+      "start_datetime": "2027-01-21T17:00:00+01:00",
+      "end_datetime": "2027-01-21T20:00:00+01:00",
+      "name": "Booking.com — A Night for AI, from Every Corner",
+      "type": "AI Agents",
+      "summary": "Three talks on AI-enabled software engineering, neuroscience of adoption and frontend interfaces as agent runtime capabilities.",
+      "description": "Booking.com and AI Native Netherlands jointly host an evening for engineers, architects, product professionals and technical leaders. Pini Reznik opens with perspectives on AI adoption in engineering; Chiara Bozzachi examines how neuroscience and human behavior can explain adoption and resistance; and Koodalarasan Pandiyan explores frontend interfaces as capabilities that an agent can use at runtime. The talks are followed by discussion and refreshments. Places are limited and the organizer requires preregistration, with confirmation or a waitlist notification sent separately.",
+      "speakers": [
+        {
+          "name": "Pini Reznik",
+          "role": "CEO and co-founder",
+          "organization": "re:cinq"
+        },
+        {
+          "name": "Chiara Bozzachi",
+          "role": "Senior Researcher",
+          "organization": "Booking.com"
+        },
+        {
+          "name": "Koodalarasan Pandiyan",
+          "role": "Senior Engineer, AI Studio",
+          "organization": "Booking.com"
+        }
+      ],
+      "format": "in_person",
+      "location": "Booking.com Amsterdam Campus, Oosterdokskade 163, 1011 DL Amsterdam, Netherlands",
+      "registration_url": "https://www.meetup.com/nl-nl/booking-com-amsterdam/events/317917713/",
+      "source_url": "https://www.meetup.com/nl-nl/booking-com-amsterdam/events/317917713/"
+    },
+    {
+      "event_id": "evt-20270120-maptime-kickoff",
+      "date": "2027-01-20",
+      "start_datetime": "2027-01-20T18:15:00+01:00",
+      "end_datetime": "2027-01-20T21:45:00+01:00",
+      "name": "2027 Kickoff Maptime",
+      "type": "Geospatial",
+      "summary": "Community mapping project showcases and collaborative OpenStreetMap work for humanitarian and local projects.",
+      "description": "Maptime Amsterdam opens 2027 at TomTom with an informal introduction, mapping project and case-study showcases from community members, and a practical OpenStreetMap session. Attendees can bring a laptop to make map contributions for local or humanitarian initiatives, share current work and discuss GIS, web mapping and geolocation with other practitioners. The scheduled listing and weekday identify January 20, 2027; the reference to 2026 in the written agenda is a typo.",
+      "speakers": [],
+      "format": "in_person",
+      "location": "TomTom, De Ruijterkade 154, 1011 AC Amsterdam, Netherlands",
+      "registration_url": "https://www.meetup.com/nl-nl/maptime-ams/events/317673494/",
+      "source_url": "https://www.meetup.com/nl-nl/maptime-ams/events/317673494/"
+    },
+    {
+      "event_id": "evt-20270114-pizzai-ai-2027",
+      "date": "2027-01-14",
+      "start_datetime": "2027-01-14T18:00:00+01:00",
+      "end_datetime": "2027-01-14T21:30:00+01:00",
+      "name": "PizzAI - AI in 2027: agentic builders en transformatie-experts komen samen",
+      "type": "AI Agents",
+      "summary": "Practical AI transformation case studies for software teams and large organizations.",
+      "description": "AI030 and host YNNO bring Utrecht's AI engineering and transformation communities together for a Dutch-language New Year session. After informal arrivals and introductions, Laurens van Wesep discusses AI trends; Rik Mulder presents the organizational and technical approach to rolling out Copilot to more than 7,000 employees; Pieter Jan Troost reviews a transformation involving 70 developers and their customers; and author Lizzy Prins considers why technically effective AI solutions may fail to be adopted and how organizations can address the problem at different stages of maturity. Practical examples are followed by informal discussion, with pizza and drinks provided. The audience includes practitioners, managers and entrepreneurs.",
+      "speakers": [
+        {
+          "name": "Laurens van Wesep",
+          "role": "Speaker",
+          "organization": ""
+        },
+        {
+          "name": "Rik Mulder",
+          "role": "Speaker",
+          "organization": "YNNO"
+        },
+        {
+          "name": "Pieter Jan Troost",
+          "role": "Speaker",
+          "organization": ""
+        },
+        {
+          "name": "Lizzy Prins",
+          "role": "Author",
+          "organization": ""
+        }
+      ],
+      "format": "in_person",
+      "location": "Youmeet Utrecht, Orteliuslaan 11, 3528 BA Utrecht, Netherlands",
+      "registration_url": "https://www.eventbrite.nl/e/pizzai-ai-in-2027-agentic-builders-en-transformatie-experts-komen-samen-tickets-2005526033353",
+      "source_url": "https://www.eventbrite.nl/e/pizzai-ai-in-2027-agentic-builders-en-transformatie-experts-komen-samen-tickets-2005526033353"
+    },
+    {
+      "event_id": "evt-20270106-maven-semantic-layer-agents",
+      "date": "2027-01-06",
+      "start_datetime": "2027-01-06T20:00:00+01:00",
+      "end_datetime": "2027-01-06T21:00:00+01:00",
+      "name": "Your First Semantic Layer for AI Agents: Built Live",
+      "type": "AI Agents",
+      "summary": "Build a semantic data layer with business definitions and expose it to agents through MCP.",
+      "description": "AI Makerspace's one-hour live lesson introduces how a semantic layer helps an AI agent interpret company data rather than relying solely on generated SQL or generic APIs. The presenters show how to connect a small database to explicit definitions and business logic, design a layer suitable for production use, and make it accessible through Model Context Protocol so agents can answer complex data questions more accurately. The session is intended for engineers and data practitioners developing dependable data-aware AI applications.",
+      "speakers": [
+        {
+          "name": "Greg Loughnane",
+          "role": "Founder and CEO",
+          "organization": "AI Makerspace"
+        },
+        {
+          "name": "Dragos Crintea",
+          "role": "Founder; AI Engineering Bootcamp Lead Instructor",
+          "organization": "HikariLabs"
+        }
+      ],
+      "format": "online",
+      "location": "Online via Maven (Zoom)",
+      "registration_url": "https://maven.com/p/b1c286/your-first-semantic-layer-for-ai-agents-built-live",
+      "source_url": "https://maven.com/p/b1c286/your-first-semantic-layer-for-ai-agents-built-live"
+    },
+    {
+      "event_id": "evt-20261230-maven-5d-parallelism",
+      "date": "2026-12-30",
+      "start_datetime": "2026-12-30T14:30:00+01:00",
+      "end_datetime": "2026-12-30T15:30:00+01:00",
+      "name": "Train Large Models with 5D Parallelism",
+      "type": "Data & ML",
+      "summary": "Distributed large-model training, GPU memory budgeting and five complementary forms of parallelism.",
+      "description": "Vizuara co-founders Rajat and Raj Dandekar explain why modern large models exceed the capacity of a single GPU and how to reason about distributed training and inference. They work through memory use for parameters, gradients, optimizer state and activations, then compare data, tensor, pipeline, context and expert parallelism, including what each approach requires GPUs to communicate. Participants learn how these strategies combine across GPU clusters and how to select a configuration based on memory constraints and communication costs instead of copying preset training flags.",
+      "speakers": [
+        {
+          "name": "Rajat Dandekar",
+          "role": "Co-founder",
+          "organization": "Vizuara"
+        },
+        {
+          "name": "Raj Dandekar",
+          "role": "Co-founder",
+          "organization": "Vizuara"
+        }
+      ],
+      "format": "online",
+      "location": "Online via Maven (Zoom)",
+      "registration_url": "https://maven.com/p/00f660/train-large-models-with-5d-parallelism",
+      "source_url": "https://maven.com/p/00f660/train-large-models-with-5d-parallelism"
+    },
+    {
+      "event_id": "evt-20270107-maven-ai-eval-pass-rates",
+      "date": "2027-01-07",
+      "start_datetime": "2027-01-07T15:00:00+01:00",
+      "end_datetime": "2027-01-07T16:00:00+01:00",
+      "name": "Beyond Pass Rates: AI Evaluation That Moves the Business",
+      "type": "Data & ML",
+      "summary": "Calibrating LLM judges, distinguishing meaningful score differences from measurement noise and making defensible release decisions.",
+      "description": "Matt Barney presents a measurement-oriented session for people building AI evaluations or making decisions using their results. He distinguishes evaluator severity, item difficulty and random variation from actual answer quality; shows why changing an LLM judge can produce different scores for identical outputs; and describes calibrating judges and setting decision thresholds and stopping rules before testing. The goal is to determine whether apparent improvements survive measurement uncertainty and can justify shipping a system. A course preview follows the technical lesson.",
+      "speakers": [
+        {
+          "name": "Matt Barney",
+          "role": "AI evaluation educator and measurement specialist; founder",
+          "organization": "LeaderForge.ai"
+        }
+      ],
+      "format": "online",
+      "location": "Online via Maven (Zoom)",
+      "registration_url": "https://maven.com/p/3f03a8/beyond-pass-rates-ai-evaluation-that-moves-the-business",
+      "source_url": "https://maven.com/p/3f03a8/beyond-pass-rates-ai-evaluation-that-moves-the-business"
+    },
+    {
+      "event_id": "evt-20270106-maven-enterprise-agent-infrastructure",
+      "date": "2027-01-06",
+      "start_datetime": "2027-01-06T13:30:00+01:00",
+      "end_datetime": "2027-01-06T14:30:00+01:00",
+      "name": "Building Enterprise Agentic AI Infrastructure for 2027",
+      "type": "AI Agents",
+      "summary": "Production infrastructure for agent runtimes, secure gateways, control planes, observability and cost management.",
+      "description": "DeepCoreX instructors explain how enterprises can evolve from individual AI agents to platforms supporting hundreds of workflows. They cover execution engines, queues, persistent state, retry policies and worker pools; centralized lifecycle management and policy enforcement; gateway design for model routing, authentication and permissions; secure access to tools and data; and distributed execution, scaling, fault tolerance and monitoring. The session also addresses infrastructure economics through token tracking, per-task cost, budgets and routing choices, using enterprise architecture examples for developers and cloud or DevOps engineers.",
+      "speakers": [
+        {
+          "name": "Ankur Narang",
+          "role": "Founder",
+          "organization": "DeepCoreX Labs"
+        },
+        {
+          "name": "Kush Khurana",
+          "role": "Venture Partner; Visiting Professor",
+          "organization": "DeepCoreX; Ashoka University"
+        },
+        {
+          "name": "Madhusudan Kumar",
+          "role": "Technology and AI Lead",
+          "organization": ""
+        }
+      ],
+      "format": "online",
+      "location": "Online via Maven (Zoom)",
+      "registration_url": "https://maven.com/p/b1abec/building-enterprise-agentic-ai-infrastructure-for-2027",
+      "source_url": "https://maven.com/p/b1abec/building-enterprise-agentic-ai-infrastructure-for-2027"
+    },
+    {
+      "event_id": "evt-20270121-maven-ml-trading-agents",
+      "date": "2027-01-21",
+      "start_datetime": "2027-01-21T17:00:00+01:00",
+      "end_datetime": "2027-01-21T17:30:00+01:00",
+      "name": "Build ML for Trading Strategies with AI Agents",
+      "type": "Data & ML",
+      "summary": "A practical framework for assigning agent tasks in ML research, portfolio simulation and backtesting.",
+      "description": "Stefan Jansen revisits an ETF research pipeline to demonstrate where agents can help prepare data, create features, run model experiments and investigate backtests. He distinguishes an experiment-running research agent from the forecasting model itself, identifies the evidence each delegated task should produce, and discusses setting boundaries, context, tools, expected artifacts and review points before execution. The session concentrates on the engineering and validation process: checking timing, costs and results remains the responsibility of the researcher.",
+      "speakers": [
+        {
+          "name": "Stefan Jansen",
+          "role": "Founder and author of Machine Learning for Trading",
+          "organization": "Applied AI"
+        }
+      ],
+      "format": "online",
+      "location": "Online via Maven (Zoom)",
+      "registration_url": "https://maven.com/p/f4e7f5",
+      "source_url": "https://maven.com/p/f4e7f5"
+    },
+    {
+      "event_id": "evt-20270113-itu-earth-observation-cubes",
+      "date": "2027-01-13",
+      "start_datetime": "2027-01-13T14:30:00+01:00",
+      "end_datetime": "2027-01-13T16:00:00+01:00",
+      "name": "From Satellite Image Time Series to Land Cover Maps: Machine Learning on Earth Observation Data Cubes",
+      "type": "Geospatial AI",
+      "summary": "A live demonstration of satellite time-series classification, Earth observation data cubes and land-cover mapping.",
+      "description": "ITU AI for Good's GeoAI workshop explains how regularly sampled satellite observations can be arranged into data cubes and analyzed to map land cover or understand changes in forests, agriculture and ecosystems. The first segment introduces data-cube concepts and machine/deep-learning classifiers; a 45-minute practical demonstration explores cloud-hosted data, temporal patterns in training examples, classifier training, map generation and accuracy assessment using the open-source sits package with R and Python interfaces. The session also introduces Earth observation embeddings and closes with audience questions. Open data and code allow participants to reproduce the workflow. Designed for researchers, students and geospatial practitioners with basic remote-sensing familiarity; programming is useful for reproducing the example but not needed to watch.",
+      "speakers": [
+        {
+          "name": "Gilberto Câmara",
+          "role": "Associate Researcher; former INPE director",
+          "organization": "Fundação Getúlio Vargas"
+        },
+        {
+          "name": "Maria Antonia Brovelli",
+          "role": "Professor; moderator",
+          "organization": "Politecnico di Milano"
+        },
+        {
+          "name": "Rohini Swaminathan",
+          "role": "Climate and Environment Data Unit; moderator",
+          "organization": "UNICEF"
+        }
+      ],
+      "format": "online",
+      "location": "Online via ITU AI for Good (Neural Network)",
+      "registration_url": "https://aiforgood.itu.int/event/from-satellite-image-time-series-to-land-cover-maps-machine-learning-on-earth-observation-data-cubes/",
+      "source_url": "https://aiforgood.itu.int/event/from-satellite-image-time-series-to-land-cover-maps-machine-learning-on-earth-observation-data-cubes/"
+    },
+    {
+      "event_id": "evt-20270121-itc-drone-mapping-ai",
+      "date": "2027-01-21",
+      "start_datetime": "2027-01-21T13:30:00+01:00",
+      "end_datetime": "2027-01-21T14:30:00+01:00",
+      "name": "Webinar - Drone Mapping: At the Crossroad of Remote Sensing, Artificial Intelligence and Big Data Analytics",
+      "type": "Geospatial AI",
+      "summary": "Research insights on drone imagery, deep learning, 3D reconstruction and real-time geospatial mapping.",
+      "description": "University of Twente's ITC faculty hosts a free webinar on applications at the intersection of UAV remote sensing, AI and large-scale geospatial computation. Professor Francesco Nex and PhD candidate Selim Iz discuss their research and experiences, including intelligent surveying, deep-learning methods, three-dimensional reconstruction and real-time mapping. The session concludes with live questions and is relevant to practitioners interested in geospatial technology as well as prospective students considering related academic programs.",
+      "speakers": [
+        {
+          "name": "Francesco Nex",
+          "role": "Professor",
+          "organization": "University of Twente ITC"
+        },
+        {
+          "name": "Selim Iz",
+          "role": "PhD candidate",
+          "organization": "University of Twente ITC"
+        }
+      ],
+      "format": "online",
+      "location": "Online via Microsoft Teams (University of Twente ITC)",
+      "registration_url": "https://www.utwente.nl/en/itc/about-itc/news-events/events/2027/1/1331109/webinar-drone-mapping-at-the-crossroad-of-remote-sensing-artificial-intelligence-and-big-data-analytics",
+      "source_url": "https://www.utwente.nl/en/itc/about-itc/news-events/events/2027/1/1331109/webinar-drone-mapping-at-the-crossroad-of-remote-sensing-artificial-intelligence-and-big-data-analytics"
+    },
+    {
+      "event_id": "evt-20270120-reactor-copilot-skills-mcp",
+      "date": "2027-01-20",
+      "start_datetime": "2027-01-20T18:00:00+01:00",
+      "end_datetime": "2027-01-20T19:30:00+01:00",
+      "name": "GitHub Copilot App Hands-On: Skills, Custom Agents, MCP, and Plugins",
+      "type": "AI Agents",
+      "summary": "A hands-on comparison of prompts, repository instructions, skills, custom agents, MCP and plugins.",
+      "description": "Microsoft Reactor's GitHub Copilot workshop teaches developers how to customize context, repeatable procedures and tool access. Participants compare prompts and repository instructions with reusable skills, custom agents and Model Context Protocol servers, modify and execute a review skill for a sample book application, and create a read-only agent with only the tools it needs. The instructors demonstrate retrieving current documentation via MCP and comparing it with local code without sending repository contents to the external service, then show how plugins combine capabilities for installation and reuse. The session corresponds to chapters four and five of the Copilot App beginner series.",
+      "speakers": [
+        {
+          "name": "Andrea Griffiths",
+          "role": "Senior Developer Advocate",
+          "organization": "GitHub"
+        },
+        {
+          "name": "Dan Wahlin",
+          "role": "Cloud Developer Advocate",
+          "organization": "Microsoft"
+        }
+      ],
+      "format": "online",
+      "location": "Online via Microsoft Reactor",
+      "registration_url": "https://developer.microsoft.com/en-us/reactor/events/27813/",
+      "source_url": "https://developer.microsoft.com/en-us/reactor/events/27813/"
+    },
+    {
+      "event_id": "evt-20270117-hosni-agent-skills-masterclass",
+      "date": "2027-01-17",
+      "start_datetime": "2027-01-17T17:00:00+01:00",
+      "end_datetime": "2027-01-17T20:00:00+01:00",
+      "name": "Agent Skills Masterclass: Build, Test and Maintain Reusable Skills",
+      "type": "AI Agents",
+      "summary": "Guided creation, testing and maintenance of reusable Claude Code skills for recurring technical tasks.",
+      "description": "Youssef Hosni leads a three-hour hands-on workshop for developers and AI practitioners who want to turn repeated procedures into reusable agent skills. Participants decide when a skill is preferable to a prompt, repository instruction or MCP integration, define inputs and expected results, create and run a Claude Code skill and test its activation on appropriate and inappropriate requests. The workshop adds references and examples, scripts and tools with dependency and permission considerations, output-quality checks and techniques for diagnosing failures. Participants document and package a tested skill for personal or team reuse, with guided exercises, a build clinic and Q&A. Bring Claude Code configured with model access, a code editor, basic terminal familiarity and a non-sensitive example workflow.",
+      "speakers": [
+        {
+          "name": "Youssef Hosni",
+          "role": "Founder; AI/ML Engineer and Applied Scientist",
+          "organization": "To Data & Beyond"
+        }
+      ],
+      "format": "online",
+      "location": "Online via Zoom (To Data & Beyond)",
+      "registration_url": "https://todatabeyond.com/webinars/agent-skills-masterclass",
+      "source_url": "https://todatabeyond.com/webinars/agent-skills-masterclass"
+    },
+    {
+      "event_id": "evt-20270124-hosni-claude-loop-engineering",
+      "date": "2027-01-24",
+      "start_datetime": "2027-01-24T17:00:00+01:00",
+      "end_datetime": "2027-01-24T20:00:00+01:00",
+      "name": "Hands-On Loop Engineering with Claude",
+      "type": "AI Agents",
+      "summary": "Design agent execution loops with persistent state, independent verification, safe boundaries and stopping conditions.",
+      "description": "Youssef Hosni's three-hour practical workshop focuses on how to turn repeated prompting into controlled agent workflows. The opening theory segment covers selecting appropriate repetitive tasks, setting goals and scope, persisting progress, separating execution from checking, permissions and stopping rules. A guided build implements a minimal Claude loop with a progress file, checks, failure review and scheduling; after a break, participants design a loop for their own coding, research, documentation or automation task with instructor feedback. The workshop provides a reusable template, working example and design checklist. Attendees should already use Claude or Claude Code and bring a workflow of their own; advanced agent-engineering experience is not required.",
+      "speakers": [
+        {
+          "name": "Youssef Hosni",
+          "role": "Founder; AI/ML Engineer and Applied Scientist",
+          "organization": "To Data & Beyond"
+        }
+      ],
+      "format": "online",
+      "location": "Online via Zoom (To Data & Beyond)",
+      "registration_url": "https://todatabeyond.com/webinars/hands-on-loop-engineering-with-claude",
+      "source_url": "https://todatabeyond.com/webinars/hands-on-loop-engineering-with-claude"
     }
   ]
 }
