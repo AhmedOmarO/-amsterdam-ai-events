@@ -1209,4 +1209,200 @@ DESCRIPTION:Topic: AI Agents\nPrice: Free\nAn architecture for collaboratio
  i-workspace
 URL:https://maven.com/p/f51ba8/build-your-own-multiplayer-ai-workspace
 END:VEVENT
+BEGIN:VEVENT
+UID:evt-20270121-booking-night-ai@amsai.events
+DTSTAMP:20261227T070000Z
+DTSTART:20270121T160000Z
+DTEND:20270121T190000Z
+SUMMARY:Booking.com — A Night for AI\, from Every Corner
+LOCATION:Booking.com Amsterdam Campus\, Oosterdokskade 163\, 1011 DL Amster
+ dam\, Netherlands
+DESCRIPTION:Topic: AI Agents\nPrice: No fee listed\; preregistration and co
+ nfirmation required\n\nThree talks on AI-enabled software engineering\, ne
+ uroscience of adoption and frontend interfaces as agent runtime capabiliti
+ es.\nRegistration: https://www.meetup.com/nl-nl/booking-com-amsterdam/even
+ ts/317917713/
+URL:https://www.meetup.com/nl-nl/booking-com-amsterdam/events/317917713/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-20270120-maptime-kickoff@amsai.events
+DTSTAMP:20261227T070000Z
+DTSTART:20270120T171500Z
+DTEND:20270120T204500Z
+SUMMARY:2027 Kickoff Maptime
+LOCATION:TomTom\, De Ruijterkade 154\, 1011 AC Amsterdam\, Netherlands
+DESCRIPTION:Topic: Geospatial\nPrice: Free\n\nCommunity mapping project sho
+ wcases and collaborative OpenStreetMap work for humanitarian and local pro
+ jects.\nRegistration: https://www.meetup.com/nl-nl/maptime-ams/events/3176
+ 73494/
+URL:https://www.meetup.com/nl-nl/maptime-ams/events/317673494/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-20270114-pizzai-ai-2027@amsai.events
+DTSTAMP:20261227T070000Z
+DTSTART:20270114T170000Z
+DTEND:20270114T203000Z
+SUMMARY:PizzAI - AI in 2027: agentic builders en transformatie-experts kome
+ n samen
+LOCATION:Youmeet Utrecht\, Orteliuslaan 11\, 3528 BA Utrecht\, Netherlands
+DESCRIPTION:Topic: AI Agents\nPrice: Free\n\nPractical AI transformation ca
+ se studies for software teams and large organizations.\nRegistration: http
+ s://www.eventbrite.nl/e/pizzai-ai-in-2027-agentic-builders-en-transformati
+ e-experts-komen-samen-tickets-2005526033353
+URL:https://www.eventbrite.nl/e/pizzai-ai-in-2027-agentic-builders-en-trans
+ formatie-experts-komen-samen-tickets-2005526033353
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-20270106-maven-semantic-layer-agents@amsai.events
+DTSTAMP:20261227T070000Z
+DTSTART:20270106T190000Z
+DTEND:20270106T200000Z
+SUMMARY:Your First Semantic Layer for AI Agents: Built Live
+LOCATION:Online via Maven (Zoom)
+DESCRIPTION:Topic: AI Agents\nPrice: Free\n\nBuild a semantic data layer wi
+ th business definitions and expose it to agents through MCP.\nRegistration
+ : https://maven.com/p/b1c286/your-first-semantic-layer-for-ai-agents-built
+ -live
+URL:https://maven.com/p/b1c286/your-first-semantic-layer-for-ai-agents-buil
+ t-live
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-20261230-maven-5d-parallelism@amsai.events
+DTSTAMP:20261227T070000Z
+DTSTART:20261230T133000Z
+DTEND:20261230T143000Z
+SUMMARY:Train Large Models with 5D Parallelism
+LOCATION:Online via Maven (Zoom)
+DESCRIPTION:Topic: Data & ML\nPrice: Free\n\nDistributed large-model traini
+ ng\, GPU memory budgeting and five complementary forms of parallelism.\nRe
+ gistration: https://maven.com/p/00f660/train-large-models-with-5d-parallel
+ ism
+URL:https://maven.com/p/00f660/train-large-models-with-5d-parallelism
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-20270107-maven-ai-eval-pass-rates@amsai.events
+DTSTAMP:20261227T070000Z
+DTSTART:20270107T140000Z
+DTEND:20270107T150000Z
+SUMMARY:Beyond Pass Rates: AI Evaluation That Moves the Business
+LOCATION:Online via Maven (Zoom)
+DESCRIPTION:Topic: Data & ML\nPrice: Free\n\nCalibrating LLM judges\, disti
+ nguishing meaningful score differences from measurement noise and making d
+ efensible release decisions.\nRegistration: https://maven.com/p/3f03a8/bey
+ ond-pass-rates-ai-evaluation-that-moves-the-business
+URL:https://maven.com/p/3f03a8/beyond-pass-rates-ai-evaluation-that-moves-t
+ he-business
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-20270106-maven-enterprise-agent-infrastructure@amsai.events
+DTSTAMP:20261227T070000Z
+DTSTART:20270106T123000Z
+DTEND:20270106T133000Z
+SUMMARY:Building Enterprise Agentic AI Infrastructure for 2027
+LOCATION:Online via Maven (Zoom)
+DESCRIPTION:Topic: AI Agents\nPrice: Free\n\nProduction infrastructure for 
+ agent runtimes\, secure gateways\, control planes\, observability and cost
+  management.\nRegistration: https://maven.com/p/b1abec/building-enterprise
+ -agentic-ai-infrastructure-for-2027
+URL:https://maven.com/p/b1abec/building-enterprise-agentic-ai-infrastructur
+ e-for-2027
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-20270121-maven-ml-trading-agents@amsai.events
+DTSTAMP:20261227T070000Z
+DTSTART:20270121T160000Z
+DTEND:20270121T163000Z
+SUMMARY:Build ML for Trading Strategies with AI Agents
+LOCATION:Online via Maven (Zoom)
+DESCRIPTION:Topic: Data & ML\nPrice: Free\n\nA practical framework for assi
+ gning agent tasks in ML research\, portfolio simulation and backtesting.\n
+ Registration: https://maven.com/p/f4e7f5
+URL:https://maven.com/p/f4e7f5
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-20270113-itu-earth-observation-cubes@amsai.events
+DTSTAMP:20261227T070000Z
+DTSTART:20270113T133000Z
+DTEND:20270113T150000Z
+SUMMARY:From Satellite Image Time Series to Land Cover Maps: Machine Learni
+ ng on Earth Observation Data Cubes
+LOCATION:Online via ITU AI for Good (Neural Network)
+DESCRIPTION:Topic: Geospatial AI\nPrice: No fee listed\n\nA live demonstrat
+ ion of satellite time-series classification\, Earth observation data cubes
+  and land-cover mapping.\nRegistration: https://aiforgood.itu.int/event/fr
+ om-satellite-image-time-series-to-land-cover-maps-machine-learning-on-eart
+ h-observation-data-cubes/
+URL:https://aiforgood.itu.int/event/from-satellite-image-time-series-to-lan
+ d-cover-maps-machine-learning-on-earth-observation-data-cubes/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-20270121-itc-drone-mapping-ai@amsai.events
+DTSTAMP:20261227T070000Z
+DTSTART:20270121T123000Z
+DTEND:20270121T133000Z
+SUMMARY:Webinar - Drone Mapping: At the Crossroad of Remote Sensing\, Artif
+ icial Intelligence and Big Data Analytics
+LOCATION:Online via Microsoft Teams (University of Twente ITC)
+DESCRIPTION:Topic: Geospatial AI\nPrice: Free\n\nResearch insights on drone
+  imagery\, deep learning\, 3D reconstruction and real-time geospatial mapp
+ ing.\nRegistration: https://www.utwente.nl/en/itc/about-itc/news-events/ev
+ ents/2027/1/1331109/webinar-drone-mapping-at-the-crossroad-of-remote-sensi
+ ng-artificial-intelligence-and-big-data-analytics
+URL:https://www.utwente.nl/en/itc/about-itc/news-events/events/2027/1/13311
+ 09/webinar-drone-mapping-at-the-crossroad-of-remote-sensing-artificial-int
+ elligence-and-big-data-analytics
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-20270120-reactor-copilot-skills-mcp@amsai.events
+DTSTAMP:20261227T070000Z
+DTSTART:20270120T170000Z
+DTEND:20270120T183000Z
+SUMMARY:GitHub Copilot App Hands-On: Skills\, Custom Agents\, MCP\, and Plu
+ gins
+LOCATION:Online via Microsoft Reactor
+DESCRIPTION:Topic: AI Agents\nPrice: No fee listed\n\nA hands-on comparison
+  of prompts\, repository instructions\, skills\, custom agents\, MCP and p
+ lugins.\nRegistration: https://developer.microsoft.com/en-us/reactor/event
+ s/27813/
+URL:https://developer.microsoft.com/en-us/reactor/events/27813/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-20270117-hosni-agent-skills-masterclass@amsai.events
+DTSTAMP:20261227T070000Z
+DTSTART:20270117T160000Z
+DTEND:20270117T190000Z
+SUMMARY:Agent Skills Masterclass: Build\, Test and Maintain Reusable Skills
+LOCATION:Online via Zoom (To Data & Beyond)
+DESCRIPTION:Topic: AI Agents\nPrice: $50 (regional pricing may vary)\n\nGui
+ ded creation\, testing and maintenance of reusable Claude Code skills for 
+ recurring technical tasks.\nRegistration: https://todatabeyond.com/webinar
+ s/agent-skills-masterclass
+URL:https://todatabeyond.com/webinars/agent-skills-masterclass
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-20270124-hosni-claude-loop-engineering@amsai.events
+DTSTAMP:20261227T070000Z
+DTSTART:20270124T160000Z
+DTEND:20270124T190000Z
+SUMMARY:Hands-On Loop Engineering with Claude
+LOCATION:Online via Zoom (To Data & Beyond)
+DESCRIPTION:Topic: AI Agents\nPrice: $50 (regional pricing may vary)\n\nDes
+ ign agent execution loops with persistent state\, independent verification
+ \, safe boundaries and stopping conditions.\nRegistration: https://todatab
+ eyond.com/webinars/hands-on-loop-engineering-with-claude
+URL:https://todatabeyond.com/webinars/hands-on-loop-engineering-with-claude
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR
